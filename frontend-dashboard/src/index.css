@@ -1,0 +1,35 @@
+/* Define as "variáveis" de cor para o nosso tema escuro */
+:root {
+  --cor-fundo-escuro: #0a0a1a; /* Um azul/preto muito escuro */
+  --cor-fundo-card: #FFFFFF;   /* Cards brancos */
+  --cor-texto-principal: #F0F0F0; /* Texto principal (claro) */
+  --cor-texto-card: #0a0a1a;  /* Texto dentro dos cards (escuro) */
+  --cor-borda-card: #2a2a3a; /* Borda sutil para os cards */
+}
+
+/* Reseta o "box-sizing", uma boa prática de CSS */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Estilo global do corpo da página */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* As nossas variáveis em ação! */
+  background-color: var(--cor-fundo-escuro);
+  color: var(--cor-texto-principal);
+  
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  color: var(--cor-texto-principal);
+  font-weight: 500;
+}

@@ -1,0 +1,15 @@
+# Ignorar ambiente virtual do Python
+venv/
+__pycache__/
+
+# Ignorar banco de dados local (o Render vai criar um novo)
+*.db
+*.sqlite3
+instance/
+
+# Ignorar arquivos pesados do Node.js (Frontend)
+frontend-dashboard/node_modules/
+frontend-dashboard/dist/
+
+# Ignorar arquivos de sistema
+.DS_Store
